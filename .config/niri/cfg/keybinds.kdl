@@ -14,7 +14,7 @@ binds {
     Mod+Period                          hotkey-overlay-title="Search Kaomoji" { spawn-sh "noctalia msg panel-toggle launcher /emo "; }
 
     // ─── Applications ───
-    Mod+Return                          hotkey-overlay-title="Open Terminal: Alacritty" { spawn "alacritty"; }
+    Mod+Return                          hotkey-overlay-title="Open Terminal: Kitty" { spawn "kitty"; }
     Mod+S                               hotkey-overlay-title="Open App Launcher: noctalia launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
     XF86Search                          { spawn-sh "noctalia msg panel-toggle launcher"; }
     Mod+B                               hotkey-overlay-title="Open Browser: Brave" { spawn "brave"; }
