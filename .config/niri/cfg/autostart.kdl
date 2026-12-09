@@ -2,7 +2,7 @@
 // https://github.com/YaLTeR/niri/wiki/Configuration:-Miscellaneous#spawn-sh-at-startup
 
     spawn-sh-at-startup "noctalia"
-    spawn-sh-at-startup "~/.config/niri/mpvpaper.sh" //live wallpaper
+    spawn-sh-at-startup "~/.local/bin/mpvpaper-wallpaper.sh" //live wallpaper
     // Clipboard history
     spawn-at-startup "wl-paste" "--type" "text" "--watch" "cliphist" "store"
     // Save Images
