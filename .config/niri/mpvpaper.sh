@@ -1,6 +1,6 @@
 #!/bin/bash
 
-VIDEOS_DIR="/home/nickescolr/Vídeos/Wallpapers/"
+VIDEOS_DIR="$HOME/Vídeos/Wallpapers/"
 MPV_OPTS="--hwdec=auto-safe --speed=0.6 --loop-file=2 --loop-playlist --shuffle --no-audio"
 
 # Launch wallpaper in background with &
