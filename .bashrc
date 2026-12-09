@@ -19,3 +19,10 @@ fi
 # Runtime env (mise/nix/asdf) — only if the file exists
 [[ -f "$HOME/.local/bin/env" ]] && . "$HOME/.local/bin/env"
 export PATH="$HOME/.local/bin:$PATH"
+
+# fnm
+FNM_PATH="/home/nickescolr/.local/share/fnm"
+if [ -d "$FNM_PATH" ]; then
+  export PATH="$FNM_PATH:$PATH"
+  eval "$(fnm env --shell bash)"
+fi
