@@ -83,7 +83,7 @@ minimum_brightness = 0.0
 
 [brightness.monitor.eDP-1]
 backend = "backlight"
-backlight_device = "amdgpu_bl2"
+# backlight_device = "amdgpu_bl2"
 
 [nightlight]
 enabled = true
